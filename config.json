@@ -1,0 +1,14 @@
+{
+    "email_settings": {
+        "imap_server": "imap.gmail.com",
+        "check_interval": 30
+    }, 
+    "siem": {
+        "server_ip": "127.0.0.1",
+        "port": 514
+    },
+    "rules": {
+        "risk_threshold": 50,
+        "suspicious_keywords": ["urgent", "invoice", "payment", "winner", "login", "verify"]
+    }
+}
